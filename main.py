@@ -290,7 +290,7 @@ async def update_stats_channels():
             verified_count = 0
             if role:
                 verified_count = sum(1 for member in guild.members if role in member.roles)
-            await ch2.edit(name=f"Veryfied: {verified_count}")
+            await ch2.edit(name=f"Verified: {verified_count}")
         except Exception as e:
             print(f"Błąd zmiany nazwy kanału statystyki zweryfikowanych: {e}")
 
